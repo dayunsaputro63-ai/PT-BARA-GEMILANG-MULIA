@@ -1,0 +1,6 @@
+{
+  "name": "Bara Gemilang Driver App",
+  "description": "Aplikasi Pelaporan Driver dan Inspeksi Kendaraan PT Bara Gemilang Mulia terintegrasi dengan database Google Sheets.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
